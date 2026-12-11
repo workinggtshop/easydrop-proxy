@@ -7,7 +7,8 @@ const FEEDS = {
   '/feed2': 'https://easydrop.one/prom-export?key=70419283037987&pid=80547932074373',
   '/feed3': 'https://easydrop.one/prom-export?key=11341144510008&pid=80547932074373',
   '/feed4': 'https://easydrop.one/prom-export?key=20169905339896&pid=80547932074373',
-  '/feed5': 'https://easydrop.one/prom-export?key=12333849528094&pid=80547932074373'
+  '/feed5': 'https://easydrop.one/prom-export?key=12333849528094&pid=80547932074373',
+  '/feed6': 'https://easydrop.one/prom-export?key=12151072586989&pid=80547932074373'
 };
 
 const PORT = process.env.PORT || 3000;
